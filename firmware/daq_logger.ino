@@ -2,6 +2,7 @@
 //structure using millis(), instead of delay() for multi-sensor sampling
 // + 115200 baud serial CSV formatting
 
+#include "config.h"
 #include <DHT.h>
 
 #define DHT_PIN 2
